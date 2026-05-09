@@ -42,6 +42,7 @@ class RecipeManager {
         this.recipes.push({ name, description, favorite: false });
         this.saveRecipes();
         this.render();
+        console.log(`Added recipe: ${name}`);
     }
 
     deleteRecipe(index) {
